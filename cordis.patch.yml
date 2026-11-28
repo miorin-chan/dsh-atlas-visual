@@ -6,10 +6,6 @@
     - id: dsh-claudelike-ui
       name: '@miorin/dsh-claudelike-ui'
       disabled: true
-    # @miorin/dsh-hide-signed-in-card
-    - id: dsh-hide-signed-in-card
-      name: '@miorin/dsh-hide-signed-in-card'
-      disabled: true
     # @miorin/dsh-sidebar-brand
     - id: dsh-sidebar-brand
       name: '@miorin/dsh-sidebar-brand'
@@ -28,6 +24,14 @@
     # @miorin/dsh-peak-pricing-sidebar
     - id: dsh-peak-pricing-sidebar
       name: '@miorin/dsh-peak-pricing-sidebar'
+    # @miorin/dsh-peak-clock
+    - id: dsh-peak-clock
+      name: '@miorin/dsh-peak-clock'
+      disabled: true
+    # @miorin/dsh-hide-signed-in-card
+    - id: dsh-hide-signed-in-card
+      name: '@miorin/dsh-hide-signed-in-card'
+      disabled: true
     # @miorin/dsh-atlas-visual (aggregate runtime)
     - id: dsh-atlas-visual
       name: "@miorin/dsh-atlas-visual"

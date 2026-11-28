@@ -7,12 +7,13 @@ import vm from 'node:vm'
 const root = new URL('../', import.meta.url)
 const members = [
   { id: 'dsh-claudelike-ui', dir: 'dsh-claudelike-ui', name: '@miorin/dsh-claudelike-ui', enabled: false },
-  { id: 'dsh-hide-signed-in-card', dir: 'dsh-hide-signed-in-card', name: '@miorin/dsh-hide-signed-in-card', enabled: false },
   { id: 'dsh-sidebar-brand', dir: 'dsh-sidebar-brand', name: '@miorin/dsh-sidebar-brand', enabled: false },
   { id: 'dsh-aggressive-sidebar', dir: 'dsh-aggressive-sidebar', name: '@miorin/dsh-aggressive-sidebar', enabled: true },
   { id: 'dsh-subtle-sidebar', dir: 'dsh-subtle-sidebar', name: '@miorin/dsh-subtle-sidebar', enabled: false },
   { id: 'dsh-sidebar-shortcut-swap', dir: 'dsh-sidebar-shortcut-swap', name: '@miorin/dsh-sidebar-shortcut-swap', enabled: false },
   { id: 'dsh-peak-pricing-sidebar', dir: 'dsh-peak-pricing-sidebar', name: '@miorin/dsh-peak-pricing-sidebar', enabled: true },
+  { id: 'dsh-peak-clock', dir: 'dsh-peak-clock', name: '@miorin/dsh-peak-clock', enabled: false },
+  { id: 'dsh-hide-signed-in-card', dir: 'dsh-hide-signed-in-card', name: '@miorin/dsh-hide-signed-in-card', enabled: false },
 ]
 
 const read = (path: string) => readFile(new URL(path, root), 'utf8')
@@ -51,7 +52,7 @@ function parseInsertRows(patch: string) {
   return rows
 }
 
-test('inserts the seven plugin rows in order plus the aggregate runtime row', async () => {
+test('inserts the eight plugin rows in order plus the aggregate runtime row', async () => {
   const manifest = JSON.parse(await read('package.json'))
   const names = members.map(member => member.name)
   assert.notEqual(manifest.private, true)

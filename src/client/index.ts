@@ -5,21 +5,23 @@ const runtime = createAggregateClient({
   bundleName: "@miorin/dsh-atlas-visual",
   members: [
     "@miorin/dsh-claudelike-ui",
-    "@miorin/dsh-hide-signed-in-card",
     "@miorin/dsh-sidebar-brand",
     "@miorin/dsh-aggressive-sidebar",
     "@miorin/dsh-subtle-sidebar",
     "@miorin/dsh-sidebar-shortcut-swap",
     "@miorin/dsh-peak-pricing-sidebar",
+    "@miorin/dsh-peak-clock",
+    "@miorin/dsh-hide-signed-in-card",
   ],
   defaults: {
     "@miorin/dsh-claudelike-ui": false,
-    "@miorin/dsh-hide-signed-in-card": false,
     "@miorin/dsh-sidebar-brand": false,
     "@miorin/dsh-aggressive-sidebar": true,
     "@miorin/dsh-subtle-sidebar": false,
     "@miorin/dsh-sidebar-shortcut-swap": false,
     "@miorin/dsh-peak-pricing-sidebar": true,
+    "@miorin/dsh-peak-clock": false,
+    "@miorin/dsh-hide-signed-in-card": false,
   },
 })
 
