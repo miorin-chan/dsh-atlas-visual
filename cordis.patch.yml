@@ -21,13 +21,9 @@
     - id: dsh-sidebar-shortcut-swap
       name: '@miorin/dsh-sidebar-shortcut-swap'
       disabled: true
-    # @miorin/dsh-peak-pricing-sidebar
-    - id: dsh-peak-pricing-sidebar
-      name: '@miorin/dsh-peak-pricing-sidebar'
     # @miorin/dsh-peak-clock
     - id: dsh-peak-clock
       name: '@miorin/dsh-peak-clock'
-      disabled: true
     # @miorin/dsh-hide-signed-in-card
     - id: dsh-hide-signed-in-card
       name: '@miorin/dsh-hide-signed-in-card'

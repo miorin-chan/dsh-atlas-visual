@@ -22,12 +22,9 @@ plugins:
   - name: '@miorin/dsh-sidebar-shortcut-swap'
     spec: link:../dsh-sidebar-shortcut-swap
     enabled: false
-  - name: '@miorin/dsh-peak-pricing-sidebar'
-    spec: 0.1.0
-    enabled: true
   - name: '@miorin/dsh-peak-clock'
     spec: link:../dsh-peak-clock
-    enabled: false
+    enabled: true
   - name: '@miorin/dsh-hide-signed-in-card'
     spec: 0.1.0
     enabled: false

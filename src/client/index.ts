@@ -9,7 +9,6 @@ const runtime = createAggregateClient({
     "@miorin/dsh-aggressive-sidebar",
     "@miorin/dsh-subtle-sidebar",
     "@miorin/dsh-sidebar-shortcut-swap",
-    "@miorin/dsh-peak-pricing-sidebar",
     "@miorin/dsh-peak-clock",
     "@miorin/dsh-hide-signed-in-card",
   ],
@@ -19,8 +18,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-aggressive-sidebar": true,
     "@miorin/dsh-subtle-sidebar": false,
     "@miorin/dsh-sidebar-shortcut-swap": false,
-    "@miorin/dsh-peak-pricing-sidebar": true,
-    "@miorin/dsh-peak-clock": false,
+    "@miorin/dsh-peak-clock": true,
     "@miorin/dsh-hide-signed-in-card": false,
   },
 })

@@ -4,8 +4,8 @@
 - [中文用户说明](../README.zh.md) · [English README](../README.md)：安装与使用说明。
 
 聚合包在插件页提供一张卡，卡内使用 DSH 原生插件行。
-成员顺序依次为 Claude 风格 UI 皮肤、侧栏品牌、激进侧边栏、低调侧边栏、倒反天罡、峰谷时间、峰谷时钟、登录后隐藏账号卡片。
-只有激进侧边栏与峰谷时间默认启用。[清单](../aggregate.yml)声明成员及其版本或 `link:` 来源。
+成员顺序依次为 Claude 风格 UI 皮肤、侧栏品牌、激进侧边栏、低调侧边栏、倒反天罡、峰谷时钟、登录后隐藏账号卡片。
+只有激进侧边栏与峰谷时钟默认启用。[清单](../aggregate.yml)声明成员及其版本或 `link:` 来源。
 生成的 [patch](../cordis.patch.yml)保留成员自己的行 ID、包名和配置，为默认关闭的成员写入 `disabled: true`，
 并追加聚合运行时行，自动把成员在 `plugins.bundle.config` 注册的设置汇总到详情页。
 一个 profile 只能选用同一行 ID 的一种装载方式。
@@ -17,7 +17,8 @@
 先构建清单中通过 `link:` 引用的同级源码目录 `../dsh-peak-clock`、
 `../dsh-subtle-sidebar` 和 `../dsh-sidebar-shortcut-swap`。
 其余成员从 npm 安装。在本目录运行 `pnpm install --frozen-lockfile`，安装会建立依赖并生成聚合文件。
-`@miorin/dsh-atlas-visual` 已发布的版本不包含本地峰谷时钟；发布新版本前须将本地成员替换为已发布的确切版本。
+`@miorin/dsh-atlas-visual` 已发布的版本不包含本地峰谷时钟；发布新版本前须先发布 `@miorin/dsh-peak-clock`，
+再把本地 `link:` 替换为确切版本。
 安装至 DSH 的入口见[用户说明](../README.zh.md)。
 
 ## 维护与校验

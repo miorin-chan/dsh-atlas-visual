@@ -20,9 +20,6 @@ importers:
       '@miorin/dsh-peak-clock':
         specifier: link:../dsh-peak-clock
         version: link:../dsh-peak-clock
-      '@miorin/dsh-peak-pricing-sidebar':
-        specifier: 0.1.0
-        version: 0.1.0
       '@miorin/dsh-sidebar-brand':
         specifier: 0.1.0
         version: 0.1.0
@@ -247,10 +244,6 @@ packages:
     resolution: {integrity: sha512-zS1cSjrpBJJT/UE4jQ5XZJcDJAFUSbe2gYQruxjz/mLLZGmoRUs8WB4yxrISZFkV3CzIQeKlTVk3aSAZ6ajsqg==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-peak-pricing-sidebar@0.1.0':
-    resolution: {integrity: sha512-hCc3Q1t9dP+m1t9vw/6bmSjOUnOopRBBHGhXRKuqfklMKuRnvFf+dx6P+2LwxQWQL1rZrM9nkuvWwCDn6u/L7A==}
-    engines: {dsh: '>=0.2.2-rc.5'}
-
   '@miorin/dsh-sidebar-brand@0.1.0':
     resolution: {integrity: sha512-z43NZvG4rHGd8Hm0J6uqq2qN/gGr2oujlxprAWMjuRSQ5V933OTSeZ6AgHig6CYYL7ScLez4+VMIHJEqjZhMuA==}
     engines: {dsh: '>=0.2.2-rc.5'}
@@ -372,8 +365,6 @@ snapshots:
   '@miorin/dsh-claudelike-ui@1.0.0': {}
 
   '@miorin/dsh-hide-signed-in-card@0.1.0': {}
-
-  '@miorin/dsh-peak-pricing-sidebar@0.1.0': {}
 
   '@miorin/dsh-sidebar-brand@0.1.0': {}
 

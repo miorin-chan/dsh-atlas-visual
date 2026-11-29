@@ -11,8 +11,7 @@ const members = [
   { id: 'dsh-aggressive-sidebar', dir: 'dsh-aggressive-sidebar', name: '@miorin/dsh-aggressive-sidebar', enabled: true },
   { id: 'dsh-subtle-sidebar', dir: 'dsh-subtle-sidebar', name: '@miorin/dsh-subtle-sidebar', enabled: false },
   { id: 'dsh-sidebar-shortcut-swap', dir: 'dsh-sidebar-shortcut-swap', name: '@miorin/dsh-sidebar-shortcut-swap', enabled: false },
-  { id: 'dsh-peak-pricing-sidebar', dir: 'dsh-peak-pricing-sidebar', name: '@miorin/dsh-peak-pricing-sidebar', enabled: true },
-  { id: 'dsh-peak-clock', dir: 'dsh-peak-clock', name: '@miorin/dsh-peak-clock', enabled: false },
+  { id: 'dsh-peak-clock', dir: 'dsh-peak-clock', name: '@miorin/dsh-peak-clock', enabled: true },
   { id: 'dsh-hide-signed-in-card', dir: 'dsh-hide-signed-in-card', name: '@miorin/dsh-hide-signed-in-card', enabled: false },
 ]
 
@@ -52,7 +51,7 @@ function parseInsertRows(patch: string) {
   return rows
 }
 
-test('inserts the eight plugin rows in order plus the aggregate runtime row', async () => {
+test('inserts the seven plugin rows in order plus the aggregate runtime row', async () => {
   const manifest = JSON.parse(await read('package.json'))
   const names = members.map(member => member.name)
   assert.notEqual(manifest.private, true)
