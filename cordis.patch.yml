@@ -28,6 +28,9 @@
     - id: dsh-hide-signed-in-card
       name: '@miorin/dsh-hide-signed-in-card'
       disabled: true
+    # @miorin/dsh-quiet-context-menu
+    - id: dsh-quiet-context-menu
+      name: '@miorin/dsh-quiet-context-menu'
     # @miorin/dsh-atlas-visual (aggregate runtime)
     - id: dsh-atlas-visual
       name: "@miorin/dsh-atlas-visual"

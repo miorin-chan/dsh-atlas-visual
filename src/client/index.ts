@@ -11,6 +11,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-sidebar-shortcut-swap",
     "@miorin/dsh-peak-clock",
     "@miorin/dsh-hide-signed-in-card",
+    "@miorin/dsh-quiet-context-menu",
   ],
   defaults: {
     "@miorin/dsh-claudelike-ui": false,
@@ -20,6 +21,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-sidebar-shortcut-swap": false,
     "@miorin/dsh-peak-clock": true,
     "@miorin/dsh-hide-signed-in-card": false,
+    "@miorin/dsh-quiet-context-menu": true,
   },
 })
 

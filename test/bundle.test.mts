@@ -13,6 +13,7 @@ const members = [
   { id: 'dsh-sidebar-shortcut-swap', dir: 'dsh-sidebar-shortcut-swap', name: '@miorin/dsh-sidebar-shortcut-swap', enabled: false },
   { id: 'dsh-peak-clock', dir: 'dsh-peak-clock', name: '@miorin/dsh-peak-clock', enabled: true },
   { id: 'dsh-hide-signed-in-card', dir: 'dsh-hide-signed-in-card', name: '@miorin/dsh-hide-signed-in-card', enabled: false },
+  { id: 'dsh-quiet-context-menu', dir: 'dsh-quiet-context-menu', name: '@miorin/dsh-quiet-context-menu', enabled: true },
 ]
 
 const read = (path: string) => readFile(new URL(path, root), 'utf8')
@@ -51,7 +52,7 @@ function parseInsertRows(patch: string) {
   return rows
 }
 
-test('inserts the seven plugin rows in order plus the aggregate runtime row', async () => {
+test('inserts the eight plugin rows in order plus the aggregate runtime row', async () => {
   const manifest = JSON.parse(await read('package.json'))
   const names = members.map(member => member.name)
   assert.notEqual(manifest.private, true)

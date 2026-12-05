@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für das Erscheinungsbild",
-    "description": "Aktiviert ein Claude-ähnliches UI-Design, blendet die angemeldete Kontokarte aus, passt das Seitenleisten-Branding an, erweitert die rechte Seitenleiste, klappt optional die linke Seitenleiste ein oder vertauscht Seitenleisten-Tastenkürzel und zeigt DeepSeek-Spitzen- und Nebenzeiten."
+    "description": "Aktiviert ein Claude-ähnliches UI-Design, blendet die angemeldete Kontokarte aus, passt das Seitenleisten-Branding an, erweitert die rechte Seitenleiste, klappt optional die linke Seitenleiste ein oder vertauscht Seitenleisten-Tastenkürzel, zeigt DeepSeek-Spitzen- und Nebenzeiten und unterdrückt versehentliche native Copy-Kontextmenüs."
   }
 }

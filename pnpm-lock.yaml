@@ -20,6 +20,9 @@ importers:
       '@miorin/dsh-peak-clock':
         specifier: link:../dsh-peak-clock
         version: link:../dsh-peak-clock
+      '@miorin/dsh-quiet-context-menu':
+        specifier: link:../dsh-quiet-context-menu
+        version: link:../dsh-quiet-context-menu
       '@miorin/dsh-sidebar-brand':
         specifier: 0.1.0
         version: 0.1.0
