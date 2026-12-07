@@ -4,7 +4,7 @@ private: false
 description: 'Customize DeepSeek Harness appearance with a Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, optional sidebar shortcut swapping, DeepSeek pricing hours, and a quieter context menu.'
 license: MIT
 engines:
-  dsh: '>=0.2.2-rc.5'
+  dsh: '>=0.2.3-alpha.4'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-claudelike-ui'
