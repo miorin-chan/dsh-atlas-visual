@@ -1,7 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-visual",
-  "version": "0.1.0",
-  "private": false,
+  "version": "0.1.2",
   "license": "MIT",
   "type": "module",
   "description": "Customize DeepSeek Harness appearance with a Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, optional sidebar shortcut swapping, and DeepSeek pricing hours.",
@@ -33,7 +32,7 @@
     "docs/README.md"
   ],
   "engines": {
-    "dsh": ">=0.2.3-alpha.4",
+    "dsh": ">=0.2.3-alpha.4 <0.2.4-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -94,14 +93,14 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-hide-signed-in-card": "0.1.0",
-    "@miorin/dsh-sidebar-brand": "0.1.0",
-    "@miorin/dsh-aggressive-sidebar": "0.1.0",
-    "@miorin/dsh-claudelike-ui": "1.0.0",
-    "@miorin/dsh-subtle-sidebar": "link:../dsh-subtle-sidebar",
-    "@miorin/dsh-sidebar-shortcut-swap": "link:../dsh-sidebar-shortcut-swap",
-    "@miorin/dsh-peak-clock": "link:../dsh-peak-clock",
-    "@miorin/dsh-quiet-context-menu": "link:../dsh-quiet-context-menu"
+    "@miorin/dsh-hide-signed-in-card": "0.1.2",
+    "@miorin/dsh-sidebar-brand": "0.1.2",
+    "@miorin/dsh-aggressive-sidebar": "0.1.2",
+    "@miorin/dsh-claudelike-ui": "1.0.2",
+    "@miorin/dsh-subtle-sidebar": "0.1.2",
+    "@miorin/dsh-sidebar-shortcut-swap": "0.1.1",
+    "@miorin/dsh-peak-clock": "0.1.1",
+    "@miorin/dsh-quiet-context-menu": "0.1.1"
   },
   "publishConfig": {
     "access": "public",

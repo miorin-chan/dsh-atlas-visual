@@ -1,33 +1,33 @@
 name: '@miorin/dsh-atlas-visual'
-version: 0.1.0
+version: 0.1.2
 private: false
 description: 'Customize DeepSeek Harness appearance with a Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, optional sidebar shortcut swapping, DeepSeek pricing hours, and a quieter context menu.'
 license: MIT
 engines:
-  dsh: '>=0.2.3-alpha.4'
+  dsh: '>=0.2.3-alpha.4 <0.2.4-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-claudelike-ui'
-    spec: 1.0.0
+    spec: 1.0.2
     enabled: false
   - name: '@miorin/dsh-sidebar-brand'
-    spec: 0.1.0
+    spec: 0.1.2
     enabled: false
   - name: '@miorin/dsh-aggressive-sidebar'
-    spec: 0.1.0
+    spec: 0.1.2
     enabled: true
   - name: '@miorin/dsh-subtle-sidebar'
-    spec: link:../dsh-subtle-sidebar
+    spec: 0.1.2
     enabled: false
   - name: '@miorin/dsh-sidebar-shortcut-swap'
-    spec: link:../dsh-sidebar-shortcut-swap
+    spec: 0.1.1
     enabled: false
   - name: '@miorin/dsh-peak-clock'
-    spec: link:../dsh-peak-clock
+    spec: 0.1.1
     enabled: true
   - name: '@miorin/dsh-hide-signed-in-card'
-    spec: 0.1.0
+    spec: 0.1.2
     enabled: false
   - name: '@miorin/dsh-quiet-context-menu'
-    spec: link:../dsh-quiet-context-menu
+    spec: 0.1.1
     enabled: true
