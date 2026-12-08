@@ -1,7 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-visual",
-  "version": "0.1.0",
-  "private": false,
+  "version": "0.1.1",
   "license": "MIT",
   "type": "module",
   "description": "Customize DeepSeek Harness appearance with a Claude-like skin, sidebar brand and account card tweaks, wider right sidebar layouts, optional sidebar shortcut swapping, and DeepSeek pricing hours.",
@@ -33,7 +32,7 @@
     "docs/README.md"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.5",
+    "dsh": ">=0.2.2-rc.5 <0.2.3-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
