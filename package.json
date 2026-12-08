@@ -93,14 +93,14 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-hide-signed-in-card": "0.1.0",
-    "@miorin/dsh-sidebar-brand": "0.1.0",
-    "@miorin/dsh-aggressive-sidebar": "0.1.0",
-    "@miorin/dsh-claudelike-ui": "1.0.0",
-    "@miorin/dsh-subtle-sidebar": "link:../dsh-subtle-sidebar",
-    "@miorin/dsh-sidebar-shortcut-swap": "link:../dsh-sidebar-shortcut-swap",
-    "@miorin/dsh-peak-clock": "link:../dsh-peak-clock",
-    "@miorin/dsh-quiet-context-menu": "link:../dsh-quiet-context-menu"
+    "@miorin/dsh-hide-signed-in-card": "0.1.1",
+    "@miorin/dsh-sidebar-brand": "0.1.1",
+    "@miorin/dsh-aggressive-sidebar": "0.1.1",
+    "@miorin/dsh-claudelike-ui": "1.0.1",
+    "@miorin/dsh-subtle-sidebar": "0.1.1",
+    "@miorin/dsh-sidebar-shortcut-swap": "0.1.0",
+    "@miorin/dsh-peak-clock": "0.1.0",
+    "@miorin/dsh-quiet-context-menu": "0.1.0"
   },
   "publishConfig": {
     "access": "public",

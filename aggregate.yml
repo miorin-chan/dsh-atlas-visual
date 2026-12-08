@@ -8,26 +8,26 @@ engines:
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-claudelike-ui'
-    spec: 1.0.0
+    spec: 1.0.1
     enabled: false
   - name: '@miorin/dsh-sidebar-brand'
-    spec: 0.1.0
+    spec: 0.1.1
     enabled: false
   - name: '@miorin/dsh-aggressive-sidebar'
-    spec: 0.1.0
+    spec: 0.1.1
     enabled: true
   - name: '@miorin/dsh-subtle-sidebar'
-    spec: link:../dsh-subtle-sidebar
+    spec: 0.1.1
     enabled: false
   - name: '@miorin/dsh-sidebar-shortcut-swap'
-    spec: link:../dsh-sidebar-shortcut-swap
-    enabled: false
-  - name: '@miorin/dsh-peak-clock'
-    spec: link:../dsh-peak-clock
-    enabled: true
-  - name: '@miorin/dsh-hide-signed-in-card'
     spec: 0.1.0
     enabled: false
+  - name: '@miorin/dsh-peak-clock'
+    spec: 0.1.0
+    enabled: true
+  - name: '@miorin/dsh-hide-signed-in-card'
+    spec: 0.1.1
+    enabled: false
   - name: '@miorin/dsh-quiet-context-menu'
-    spec: link:../dsh-quiet-context-menu
+    spec: 0.1.0
     enabled: true

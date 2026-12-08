@@ -9,29 +9,29 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-aggressive-sidebar':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.1.1
+        version: 0.1.1
       '@miorin/dsh-claudelike-ui':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       '@miorin/dsh-hide-signed-in-card':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.1.1
+        version: 0.1.1
       '@miorin/dsh-peak-clock':
-        specifier: link:../dsh-peak-clock
-        version: link:../dsh-peak-clock
-      '@miorin/dsh-quiet-context-menu':
-        specifier: link:../dsh-quiet-context-menu
-        version: link:../dsh-quiet-context-menu
-      '@miorin/dsh-sidebar-brand':
         specifier: 0.1.0
         version: 0.1.0
+      '@miorin/dsh-quiet-context-menu':
+        specifier: 0.1.0
+        version: 0.1.0
+      '@miorin/dsh-sidebar-brand':
+        specifier: 0.1.1
+        version: 0.1.1
       '@miorin/dsh-sidebar-shortcut-swap':
-        specifier: link:../dsh-sidebar-shortcut-swap
-        version: link:../dsh-sidebar-shortcut-swap
+        specifier: 0.1.0
+        version: 0.1.0
       '@miorin/dsh-subtle-sidebar':
-        specifier: link:../dsh-subtle-sidebar
-        version: link:../dsh-subtle-sidebar
+        specifier: 0.1.1
+        version: 0.1.1
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.1.0
@@ -235,20 +235,36 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-aggressive-sidebar@0.1.0':
-    resolution: {integrity: sha512-5BCU420tl8wWWRB2alEVdoDQF1nnNOcp7wjxxCVR++Mh+bOCAkOb+5iYDzInzycsRoZ5NlxCVpUS16/GKuCgKg==}
+  '@miorin/dsh-aggressive-sidebar@0.1.1':
+    resolution: {integrity: sha512-BYx5U3rx/144fGIH2nR3DkqJVFZe6hN38vxzxTl+pBaAK2SMWr8asqB1nni5UK+xC5rLS9gFNSJb9fJ6xaFN7A==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-claudelike-ui@1.0.0':
-    resolution: {integrity: sha512-oLcI65oQf70tKsHmqvdjzSgaB7HPGUiYfSL+zD6o2lnP3nQ5pqlL4bty68VyEh1fLDaUEf3mb0aO4H1wP8/57A==}
+  '@miorin/dsh-claudelike-ui@1.0.1':
+    resolution: {integrity: sha512-ED8HywDjgamrHnfuumQ/4Qrv45faWtXkAVbCCtcDxoRCTzpYdmLaNGiUitcluWPP/LpsXkLvWxGT3j0O8QKV/g==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-hide-signed-in-card@0.1.0':
-    resolution: {integrity: sha512-zS1cSjrpBJJT/UE4jQ5XZJcDJAFUSbe2gYQruxjz/mLLZGmoRUs8WB4yxrISZFkV3CzIQeKlTVk3aSAZ6ajsqg==}
+  '@miorin/dsh-hide-signed-in-card@0.1.1':
+    resolution: {integrity: sha512-vDxg5Q4c6ccyOyvsMeUgT/tyxYszIekykjtjwfojnaUPRQMdIuGKvRqSB7kYWDNhO/DqedaaO+K3lm0epK1yNw==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-sidebar-brand@0.1.0':
-    resolution: {integrity: sha512-z43NZvG4rHGd8Hm0J6uqq2qN/gGr2oujlxprAWMjuRSQ5V933OTSeZ6AgHig6CYYL7ScLez4+VMIHJEqjZhMuA==}
+  '@miorin/dsh-peak-clock@0.1.0':
+    resolution: {integrity: sha512-wmboWLeLLFY01BzN9M93t2EQ5FiWYvYUqZFchWn/4vsiDMq85qmQWijZ1msQcr3cHXTtJmtLVGgd/95w5c/BlQ==}
+    engines: {dsh: '>=0.2.2-rc.5'}
+
+  '@miorin/dsh-quiet-context-menu@0.1.0':
+    resolution: {integrity: sha512-3YT6ZZU3KCckM5iDo+jRXLe1Tq3FVdPauqr6Hi7R/YBffnofRDBIaEsg0StbbTYwTqMKBLeuqBUHAvAiGGa8Bg==}
+    engines: {dsh: '>=0.2.2-rc.5'}
+
+  '@miorin/dsh-sidebar-brand@0.1.1':
+    resolution: {integrity: sha512-o52V21S4gFR2aj2VSd+Rr6Hqn8xKgIbk0dZCEMfiRA5VjZSh5T8eoA7MrUSrtecbpmcGbVCisjVgCFb2CHC4Yg==}
+    engines: {dsh: '>=0.2.2-rc.5'}
+
+  '@miorin/dsh-sidebar-shortcut-swap@0.1.0':
+    resolution: {integrity: sha512-0BgDnP4llQNFjNSklRV9G/mcVpH0ZmJDoxqoMU5AYLmEQw8QgPfUUKM81rnsr60cvV0n+UJTQ2dMHLXDV1EAbg==}
+    engines: {dsh: '>=0.2.2-rc.5'}
+
+  '@miorin/dsh-subtle-sidebar@0.1.1':
+    resolution: {integrity: sha512-zjcXsCeKVhSpsz41xpA2T+iid/fwhOHINpzHceN0grOPcaJya+01Lq/5Bk3BGpYOfDjNtenMU+VBASB8nxURdw==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
   '@standard-schema/spec@1.1.0':
@@ -363,13 +379,21 @@ snapshots:
 
   '@miorin/dsh-aggregate@0.1.0': {}
 
-  '@miorin/dsh-aggressive-sidebar@0.1.0': {}
+  '@miorin/dsh-aggressive-sidebar@0.1.1': {}
 
-  '@miorin/dsh-claudelike-ui@1.0.0': {}
+  '@miorin/dsh-claudelike-ui@1.0.1': {}
 
-  '@miorin/dsh-hide-signed-in-card@0.1.0': {}
+  '@miorin/dsh-hide-signed-in-card@0.1.1': {}
 
-  '@miorin/dsh-sidebar-brand@0.1.0': {}
+  '@miorin/dsh-peak-clock@0.1.0': {}
+
+  '@miorin/dsh-quiet-context-menu@0.1.0': {}
+
+  '@miorin/dsh-sidebar-brand@0.1.1': {}
+
+  '@miorin/dsh-sidebar-shortcut-swap@0.1.0': {}
+
+  '@miorin/dsh-subtle-sidebar@0.1.1': {}
 
   '@standard-schema/spec@1.1.0': {}
 
