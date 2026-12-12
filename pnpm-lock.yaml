@@ -9,36 +9,36 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-aggressive-sidebar':
-        specifier: 0.1.2
-        version: 0.1.2
+        specifier: link:../dsh-aggressive-sidebar
+        version: link:../dsh-aggressive-sidebar
       '@miorin/dsh-claudelike-ui':
-        specifier: 1.0.2
-        version: 1.0.2
+        specifier: link:../dsh-claudelike-ui
+        version: link:../dsh-claudelike-ui
       '@miorin/dsh-hide-signed-in-card':
-        specifier: 0.1.2
-        version: 0.1.2
+        specifier: link:../dsh-hide-signed-in-card
+        version: link:../dsh-hide-signed-in-card
       '@miorin/dsh-peak-clock':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: link:../dsh-peak-clock
+        version: link:../dsh-peak-clock
       '@miorin/dsh-quiet-context-menu':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: link:../dsh-quiet-context-menu
+        version: link:../dsh-quiet-context-menu
       '@miorin/dsh-sidebar-brand':
-        specifier: 0.1.2
-        version: 0.1.2
+        specifier: link:../dsh-sidebar-brand
+        version: link:../dsh-sidebar-brand
       '@miorin/dsh-sidebar-shortcut-swap':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: link:../dsh-sidebar-shortcut-swap
+        version: link:../dsh-sidebar-shortcut-swap
       '@miorin/dsh-subtle-sidebar':
-        specifier: 0.1.2
-        version: 0.1.2
+        specifier: link:../dsh-subtle-sidebar
+        version: link:../dsh-subtle-sidebar
     devDependencies:
       '@deepseek-ai/cordis':
-        specifier: 4.2.0-alpha.3
-        version: 4.2.0-alpha.3
+        specifier: 4.2.0-alpha.4
+        version: 4.2.0-alpha.4
       '@deepseek-ai/dsh-client-ui-primitives':
-        specifier: 0.2.3-alpha.4
-        version: 0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)
+        specifier: 0.3.0-alpha.1
+        version: 0.3.0-alpha.1(@deepseek-ai/cordis@4.2.0-alpha.4)
       '@miorin/dsh-aggregate':
         specifier: 0.1.0
         version: 0.1.0
@@ -54,25 +54,25 @@ importers:
 
 packages:
 
-  '@deepseek-ai/cordis@4.2.0-alpha.3':
-    resolution: {integrity: sha512-ouJHIPn844K9kHUsqy48NDlzdHjZtX+tOrqUkPVcNwo5MJ/p7K495Mc3/W3w491TlUlDKl42oFUoq4ykERnKnw==}
+  '@deepseek-ai/cordis@4.2.0-alpha.4':
+    resolution: {integrity: sha512-B9ccNvb1Kni11GvTuKKio+lw0MMnkGwBwLu2EC3z2l/CfxQyRdPntkUHgLtgvqSSfWo1OqB2hkFLHveIGRyX5g==}
     hasBin: true
     peerDependencies:
-      '@deepseek-ai/cordis-plugin-include': ~1.2.0-alpha.3
-      '@deepseek-ai/cordis-plugin-loader': ~1.2.0-alpha.3
+      '@deepseek-ai/cordis-plugin-include': ~1.2.0-alpha.4
+      '@deepseek-ai/cordis-plugin-loader': ~1.2.0-alpha.4
     peerDependenciesMeta:
       '@deepseek-ai/cordis-plugin-include':
         optional: true
       '@deepseek-ai/cordis-plugin-loader':
         optional: true
 
-  '@deepseek-ai/cosmokit@1.10.0-alpha.3':
-    resolution: {integrity: sha512-QA2nUuwjTq+K5898sZ3N3xSyxXRX2Skr00saAKTpFF9Vk0WlT5xD8TxntW5Ic2LY1jm7kovfqwG6kEiwy8/kDA==}
+  '@deepseek-ai/cosmokit@1.10.0-alpha.4':
+    resolution: {integrity: sha512-6Eh0eYtMG3tEn0lvwqG5IR7t2itMDtVL+/KhUKzIKEZq0l1ctJRyNH232LHSQxgQlDkySrs9IX4Is8mxGJS0cg==}
 
-  '@deepseek-ai/dsh-client-ui-primitives@0.2.3-alpha.4':
-    resolution: {integrity: sha512-wKT/QrJ+z9NDk3bVqnAo9nH/yr5GnodlQikV8HeTFz6kc+4vms48kYI/zEgcIS8c6jInIm8nNEoCoudN5PHS5Q==}
+  '@deepseek-ai/dsh-client-ui-primitives@0.3.0-alpha.1':
+    resolution: {integrity: sha512-fm24PbkbwFifP8xum8HAcDhtOixEa3drh+zHjkNNCnCGjVgkfKwMDRnseluLR3LDQAsGJmTYRzL7KeWhIBhFhg==}
     peerDependencies:
-      '@deepseek-ai/cordis': ~4.2.0-alpha.3
+      '@deepseek-ai/cordis': ~4.2.0-alpha.4
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -235,38 +235,6 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-aggressive-sidebar@0.1.2':
-    resolution: {integrity: sha512-Jiix0nJ4t6Wj/xJGigdv8balLFnDpaEUTd8lfaO1cYGHz0bHnWPHVKy8L6zn21C5D8U8EzFMEhBW2odeMu0XQQ==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-claudelike-ui@1.0.2':
-    resolution: {integrity: sha512-Y6y9B9Hjkp3O3q5j6H3IY/LHidvm2dn4QeU7RcicoH5KT0yyLDmjptr34nDBLecUSVEUcw62+TQfEPfxezbgZQ==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-hide-signed-in-card@0.1.2':
-    resolution: {integrity: sha512-xB5VORTuZNqYejR/m+2B9YaEicrLXbTMhmqLDgPkEzOHHxYSjgE4oqEis03LHNgAUWoqt0/ZX8pBuU14rAFurQ==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-peak-clock@0.1.1':
-    resolution: {integrity: sha512-K/DPc/EDUmg5gTZAo70uHdlzrKt8klyhO0WxBJeXrEQcgj2fB8NFaQ8fKUHLo6SbvM1uSkYdr8FPuP/NsPfjww==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-quiet-context-menu@0.1.1':
-    resolution: {integrity: sha512-0f+POKNk31pwYOeywHUQLyWvoXmI8QTJKI0OQ47GCmMWHRG17tiLISrgj/7456+E0Kusy2xV27ytI23PpUxbVA==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-sidebar-brand@0.1.2':
-    resolution: {integrity: sha512-a/n9dNXEObn7fcWgPNRDVX1CPK9D0zW9znJmIJXIVQXehDq50JE6lQQETGRfOv8aqmgEt0IG6bu8DzZhha9ZVQ==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-sidebar-shortcut-swap@0.1.1':
-    resolution: {integrity: sha512-rSQrO/8LAUe/C2Ti3NBDvupwDuM9V8PcDgAhx+nCJRnb/ol0Y2JCMC1dnb6/yrC/mvIbSJPuNinvkYDOrCW5Ew==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-subtle-sidebar@0.1.2':
-    resolution: {integrity: sha512-F8N37Bqpx6Qtdaj1g9B/uDCOMRRjJuNGnrMDArnzLkd4W+zR7wYAbDk4ZMn93X/cET3IWxppftPT9fYMtl55rQ==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
@@ -288,16 +256,16 @@ packages:
 
 snapshots:
 
-  '@deepseek-ai/cordis@4.2.0-alpha.3':
+  '@deepseek-ai/cordis@4.2.0-alpha.4':
     dependencies:
-      '@deepseek-ai/cosmokit': 1.10.0-alpha.3
+      '@deepseek-ai/cosmokit': 1.10.0-alpha.4
       '@standard-schema/spec': 1.1.0
 
-  '@deepseek-ai/cosmokit@1.10.0-alpha.3': {}
+  '@deepseek-ai/cosmokit@1.10.0-alpha.4': {}
 
-  '@deepseek-ai/dsh-client-ui-primitives@0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)':
+  '@deepseek-ai/dsh-client-ui-primitives@0.3.0-alpha.1(@deepseek-ai/cordis@4.2.0-alpha.4)':
     dependencies:
-      '@deepseek-ai/cordis': 4.2.0-alpha.3
+      '@deepseek-ai/cordis': 4.2.0-alpha.4
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -378,22 +346,6 @@ snapshots:
     optional: true
 
   '@miorin/dsh-aggregate@0.1.0': {}
-
-  '@miorin/dsh-aggressive-sidebar@0.1.2': {}
-
-  '@miorin/dsh-claudelike-ui@1.0.2': {}
-
-  '@miorin/dsh-hide-signed-in-card@0.1.2': {}
-
-  '@miorin/dsh-peak-clock@0.1.1': {}
-
-  '@miorin/dsh-quiet-context-menu@0.1.1': {}
-
-  '@miorin/dsh-sidebar-brand@0.1.2': {}
-
-  '@miorin/dsh-sidebar-shortcut-swap@0.1.1': {}
-
-  '@miorin/dsh-subtle-sidebar@0.1.2': {}
 
   '@standard-schema/spec@1.1.0': {}
 
