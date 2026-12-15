@@ -9,29 +9,29 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-aggressive-sidebar':
-        specifier: link:../dsh-aggressive-sidebar
-        version: link:../dsh-aggressive-sidebar
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-claudelike-ui':
-        specifier: link:../dsh-claudelike-ui
-        version: link:../dsh-claudelike-ui
+        specifier: 1.0.3
+        version: 1.0.3
       '@miorin/dsh-hide-signed-in-card':
-        specifier: link:../dsh-hide-signed-in-card
-        version: link:../dsh-hide-signed-in-card
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-peak-clock':
-        specifier: link:../dsh-peak-clock
-        version: link:../dsh-peak-clock
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-quiet-context-menu':
-        specifier: link:../dsh-quiet-context-menu
-        version: link:../dsh-quiet-context-menu
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-sidebar-brand':
-        specifier: link:../dsh-sidebar-brand
-        version: link:../dsh-sidebar-brand
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-sidebar-shortcut-swap':
-        specifier: link:../dsh-sidebar-shortcut-swap
-        version: link:../dsh-sidebar-shortcut-swap
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-subtle-sidebar':
-        specifier: link:../dsh-subtle-sidebar
-        version: link:../dsh-subtle-sidebar
+        specifier: 0.1.3
+        version: 0.1.3
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.0-alpha.4
@@ -40,8 +40,8 @@ importers:
         specifier: 0.3.0-alpha.1
         version: 0.3.0-alpha.1(@deepseek-ai/cordis@4.2.0-alpha.4)
       '@miorin/dsh-aggregate':
-        specifier: link:../../packages/dsh-aggregate
-        version: link:../../packages/dsh-aggregate
+        specifier: 0.1.1
+        version: 0.1.1
       '@types/node':
         specifier: 22.20.5
         version: 22.20.5
@@ -230,6 +230,43 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@miorin/dsh-aggregate@0.1.1':
+    resolution: {integrity: sha512-fZaCSZ6wBmOHYARRKSkXus34oIU6XixjEThMw42n4KqDCn2EnY2tkN7yjBbR1K5nDzM7z7lX9htchZjTOLcNAw==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+    hasBin: true
+
+  '@miorin/dsh-aggressive-sidebar@0.1.3':
+    resolution: {integrity: sha512-p1/hKSFuirkR5Uyo5OJLW1BulYcfnyGZperW2l6jQF4GJUu4MOBMKlr1qkYvoNiD6+PztH0JCdoZcvkR+9rc4Q==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-claudelike-ui@1.0.3':
+    resolution: {integrity: sha512-zaOxA73LP9Ejg7+hJKq1kzu6BC7HFYiX3sP/is8yb0qBY8eytsonJ2rMOftM+sPP2nDSjkUJoe8MM1OOjVdkqw==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-hide-signed-in-card@0.1.3':
+    resolution: {integrity: sha512-0PJ8hsdGeePlUnzZra1nIDORlfy/ATROTrR1haF2xgQshfU1owNRffMiGJ58f84x4EGyWJFJjGLHP3j65o9OAA==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-peak-clock@0.1.2':
+    resolution: {integrity: sha512-T6l97qSnJqUfwLY29P+mM9pxj0roKYuRLzxyGGzCBckZO1iYP0xD3STKWeX4XC37L3tEV7WzPC7Ukk6MpC6oKA==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-quiet-context-menu@0.1.2':
+    resolution: {integrity: sha512-sjZLjFyN3MjJG0Q+c7zKTjqrivt6ZpZUCX96KwK8PDXKi2prsPevN2gzSFV/aEeTkwYAXXO/QIYnE5ukcGc+fw==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-sidebar-brand@0.1.3':
+    resolution: {integrity: sha512-urBYwGb8Hyrm4N+HZdcv4Ybqz0xW/+dqe17Vz0JI2XRfkubkNGzu9hUzXisSlHjFad4+fgvygCIPtFXpYHO33w==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-sidebar-shortcut-swap@0.1.2':
+    resolution: {integrity: sha512-4y5mksfawYvnVK86ODYCLV7hO+LMoVCTxUzHBxb0gHSuMuxjXLiBSljq6WjyLBX8C+p+XS0GgzVnxcyIGrVNmA==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-subtle-sidebar@0.1.3':
+    resolution: {integrity: sha512-jUXsc9nJh7W8ot5h2yxmj1/pcWcbbsugaN1AT4pOfy0AB5Vyg6UfUlvJGfbJ5QhC9rMWYGClQH8D9OiYBLgR+g==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
@@ -339,6 +376,24 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@miorin/dsh-aggregate@0.1.1': {}
+
+  '@miorin/dsh-aggressive-sidebar@0.1.3': {}
+
+  '@miorin/dsh-claudelike-ui@1.0.3': {}
+
+  '@miorin/dsh-hide-signed-in-card@0.1.3': {}
+
+  '@miorin/dsh-peak-clock@0.1.2': {}
+
+  '@miorin/dsh-quiet-context-menu@0.1.2': {}
+
+  '@miorin/dsh-sidebar-brand@0.1.3': {}
+
+  '@miorin/dsh-sidebar-shortcut-swap@0.1.2': {}
+
+  '@miorin/dsh-subtle-sidebar@0.1.3': {}
 
   '@standard-schema/spec@1.1.0': {}
 
