@@ -15,11 +15,11 @@ importers:
         specifier: 1.0.3
         version: 1.0.3
       '@miorin/dsh-hide-signed-in-card':
+        specifier: 0.1.4
+        version: 0.1.4
+      '@miorin/dsh-peak-clock':
         specifier: 0.1.3
         version: 0.1.3
-      '@miorin/dsh-peak-clock':
-        specifier: 0.1.2
-        version: 0.1.2
       '@miorin/dsh-quiet-context-menu':
         specifier: 0.1.2
         version: 0.1.2
@@ -243,12 +243,12 @@ packages:
     resolution: {integrity: sha512-zaOxA73LP9Ejg7+hJKq1kzu6BC7HFYiX3sP/is8yb0qBY8eytsonJ2rMOftM+sPP2nDSjkUJoe8MM1OOjVdkqw==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
-  '@miorin/dsh-hide-signed-in-card@0.1.3':
-    resolution: {integrity: sha512-0PJ8hsdGeePlUnzZra1nIDORlfy/ATROTrR1haF2xgQshfU1owNRffMiGJ58f84x4EGyWJFJjGLHP3j65o9OAA==}
+  '@miorin/dsh-hide-signed-in-card@0.1.4':
+    resolution: {integrity: sha512-/hqzoPl2QfUKr+jbKcr3zqSNFP9q7o6naq5sd/URVP5t/pCx8hMVSePWyrq2xquNY6ls4Ai9E/w71EFU4ZmAug==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
-  '@miorin/dsh-peak-clock@0.1.2':
-    resolution: {integrity: sha512-T6l97qSnJqUfwLY29P+mM9pxj0roKYuRLzxyGGzCBckZO1iYP0xD3STKWeX4XC37L3tEV7WzPC7Ukk6MpC6oKA==}
+  '@miorin/dsh-peak-clock@0.1.3':
+    resolution: {integrity: sha512-kXgjvnUB6MYv9hATx3R/xMWetKAOYqpdrNbzZOjCR1WgV7s6BvynJPBS4fbUNxI4rMmquQ+UT0+GteDGdrj00Q==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
   '@miorin/dsh-quiet-context-menu@0.1.2':
@@ -383,9 +383,9 @@ snapshots:
 
   '@miorin/dsh-claudelike-ui@1.0.3': {}
 
-  '@miorin/dsh-hide-signed-in-card@0.1.3': {}
+  '@miorin/dsh-hide-signed-in-card@0.1.4': {}
 
-  '@miorin/dsh-peak-clock@0.1.2': {}
+  '@miorin/dsh-peak-clock@0.1.3': {}
 
   '@miorin/dsh-quiet-context-menu@0.1.2': {}
 
